@@ -4,7 +4,7 @@ You will find information about the intentions and plans, the general architectu
 Additionally, this wiki will detail what the user experience is intended to be like and how it may be improved in the future.
 Like the application for the user, this wiki is meant to be engaging and inspiring.
 
-Such a product is never finished:
+Such a product is never finished.
 
 # Long term goal
 There is a need for guidance for many of us. We have an notion of what we want but no idea how to get there.
@@ -53,12 +53,22 @@ The GUI will consist of a login screen, achievement tree screen, user and person
 ### Reward Screen
 
 ### Options Menu
-## Interfaces
+
+## Process-Interfaces
+Interfaces are provided to interact on the lower levels of the implementation from the GUI of your choice.
+Should you plan to implement your own feel free to build on top of these interfaces.
+For safety reasons the interfaces will only expose the top levels of the architecture, such as process layer, and will have no direct access to databases or other parts containing sensitive information.
 
 ## Processes
+The process layer takes care of commands coming from the GUI through the process-interfaces. 
+Here high level tasks will be taken care of with the use of services on the level below. 
+
+Processes do not have any database related knowledge.
 
 ## Services
+The service layer is the part of the architecture that has access to databases and other sensitive information. Services have database specific knowledge and can be approached by any process.
 
 ## Databases
+Databases contain the bulk of information. Their main task is to securely handle stored information while only exposing the correct data to the service layer. Databases cannot be accessed from higher levels such as process or interface layer, and especially not from the GUI.
 
 # 'Nice to have's
