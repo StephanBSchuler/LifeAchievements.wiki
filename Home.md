@@ -7,6 +7,13 @@ Like the application for the user, this wiki is meant to be engaging and inspiri
 
 Such a product is never finished:
 
+# Long term goal
+There is a need for guidance for many of us. We have an notion of what we want but no idea how to get there.
+This application will be a way to help with this.
+It is not meant as a mere way of tracking what has been achieved so far but also what needs to be done in order to get where you want to be. The desire to become a fire fighter cannot be fulfilled unless you have proven until then that you can exert the necessary physical power. You need to have trained and successfully shown that you can handle all the equipment, that you know the basic and advanced facts about different kinds of fire and how to deal with them. 
+
+Summed up: You need a list of things to check off before a more difficult thing can be attacked.
+
 > The Road goes ever on and on
 
 > Down from the door where it began.
@@ -24,8 +31,6 @@ Such a product is never finished:
 > And whither then? I cannot say. 
 
 _(J.R.R. Tolkien)_
-
-# Long term goal
 
 # Milestones
 
